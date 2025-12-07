@@ -1,0 +1,6 @@
+node_modules/
+*.log
+students.json
+backups/
+.DS_Store
+
