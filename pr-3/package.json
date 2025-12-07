@@ -1,0 +1,16 @@
+{
+  "name": "pr-3",
+  "version": "3.0.0",
+  "description": "Practice 3 - HTTP Server and REST API",
+  "license": "MIT",
+  "author": "vtihii",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "main-task": "node src/index.js",
+    "task1": "node src/task1.js",
+    "task2": "node src/task2.js",
+    "task3": "node src/task3.js"
+  }
+}
+
