@@ -5,6 +5,3 @@ backups/
 *.log
 .DS_Store
 
-# Docker
-docker-compose.override.yml
-
